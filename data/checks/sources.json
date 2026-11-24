@@ -1,0 +1,29 @@
+{
+ "sources": [
+  {
+   "id": "pravo-voronezh",
+   "kind": "legislation",
+   "name": {
+    "en": "Voronezh Oblast: Official Internet Portal of Legal Information (region36)",
+    "ru": "Voronezh Oblast: Официальный интернет-портал правовой информации (region36)"
+   },
+   "url": "http://publication.pravo.gov.ru/documents/block/region36",
+   "reads": {
+    "en": "every page of the subject's law-type documents (metadata API), each check",
+    "ru": "все страницы списка законов субъекта (API метаданных), при каждой проверке"
+   },
+   "folders": [
+    "zakony-<year>/"
+   ],
+   "schedule": "daily",
+   "state": "watched",
+   "corpora": [
+    "russia/voronezh/acts"
+   ],
+   "interval": 3.2,
+   "repo": "russia-voronezh-law",
+   "group": "pravo",
+   "tz": "Europe/Moscow"
+  }
+ ]
+}
