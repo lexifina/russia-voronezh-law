@@ -1,0 +1,89 @@
+{
+ "parts": {
+  "30-zakony-2014.json": {
+   "acts": [
+    "zakony-2014"
+   ],
+   "sha256": "6afcf2d70520cda0ea190280ac8480299a199fbc323395948bcf2e01b195c53d"
+  },
+  "30-zakony-2015.json": {
+   "acts": [
+    "zakony-2015"
+   ],
+   "sha256": "31a6e84228055a9bf2ca99580daf392040da9b8230981d9127e8a7b2b18816c4"
+  },
+  "30-zakony-2016.json": {
+   "acts": [
+    "zakony-2016"
+   ],
+   "sha256": "4793db22c8792d108f9151a047e0122364d3da0a8aa59f0d37146239068bdcaf"
+  },
+  "30-zakony-2017.json": {
+   "acts": [
+    "zakony-2017"
+   ],
+   "sha256": "bbee4b1c6caa73fe6ef87cebe79319996a88249f6169a574e1f647b35a96bcbc"
+  },
+  "30-zakony-2018.json": {
+   "acts": [
+    "zakony-2018"
+   ],
+   "sha256": "d100c3a752956bd368249371f9979e404dc78d0f637960845498b0ef6cb4c80b"
+  },
+  "30-zakony-2019.json": {
+   "acts": [
+    "zakony-2019"
+   ],
+   "sha256": "84ae00c0241b516dfd09a790f1ce85cc3860e85fb750ef15dda7ca4e20e455b2"
+  },
+  "30-zakony-2020.json": {
+   "acts": [
+    "zakony-2020"
+   ],
+   "sha256": "f970bffafa13003d9865197cef5f1a3d8d07101867e0c83e40f41b2ed8759ebe"
+  },
+  "30-zakony-2021.json": {
+   "acts": [
+    "zakony-2021"
+   ],
+   "sha256": "5c692c9eba1cbbcc393a38b4edf77384059f0c4740d14398ae614ea1b02f0d41"
+  },
+  "30-zakony-2022.json": {
+   "acts": [
+    "zakony-2022"
+   ],
+   "sha256": "6375c46913c3226dc0c6602ca0cf68a5d5208f411616869704251a909610ef83"
+  },
+  "30-zakony-2023.json": {
+   "acts": [
+    "zakony-2023"
+   ],
+   "sha256": "35ef5bbea8764e6f69e0e40689ef34b16f91e39c9173b9d3ea6ee21081a20d80"
+  },
+  "30-zakony-2024.json": {
+   "acts": [
+    "zakony-2024"
+   ],
+   "sha256": "e92de6dde7cfc7306a8b674b9febe22f1de7c854789438fbf04b7eb43c34fde7"
+  },
+  "30-zakony-2025.json": {
+   "acts": [
+    "zakony-2025"
+   ],
+   "sha256": "4dd2d0806ab45e21434135c5310a937556e43017d8ea299f3a9556cc20cf4415"
+  },
+  "30-zakony-2026.json": {
+   "acts": [
+    "zakony-2026"
+   ],
+   "sha256": "ce8e66e69a2e85a53ae012b5d51c1877582c1d26ba392584cdd6a96c98b324e5"
+  },
+  "95-watch-20261124-001.json": {
+   "acts": [
+    "zakony-2026"
+   ],
+   "sha256": "e7e8261227900736bfba29ebdf4304774ec27aac7f3fb5c1626eba42a885cd8f"
+  }
+ },
+ "schema": 1
+}
