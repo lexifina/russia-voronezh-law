@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:35:20Z",
+ "generated": "2026-12-02T06:19:21Z",
  "latest": {
   "pravo-voronezh|russia/voronezh/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2116,
     "source_in_scope": 2116
    },
-   "check_id": "ru-pravo-voronezh-20261201T062455Z",
+   "check_id": "ru-pravo-voronezh-20261202T060957Z",
    "commits": null,
    "corpus": "russia/voronezh/acts",
    "error": null,
-   "finished": "2026-12-01T06:26:19Z",
+   "finished": "2026-12-02T06:10:47Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region36: 2116 law-type documents listed (every page read); 2116 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2116 law-type documents in block region36; newest published 2026-11-26",
    "source": "pravo-voronezh",
-   "started": "2026-12-01T06:24:55Z",
+   "started": "2026-12-02T06:09:57Z",
    "unexplained": 0,
    "update": {
     "parts": []
