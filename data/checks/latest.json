@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:19:21Z",
+ "generated": "2026-12-03T06:18:55Z",
  "latest": {
   "pravo-voronezh|russia/voronezh/acts": {
    "attempt": 1,
@@ -12,26 +12,38 @@
     "sampled": 2
    },
    "census": {
-    "checked": 2116,
+    "checked": 2123,
     "current": 2116,
     "gone": 0,
     "held": 2116,
     "newest_in_repo": "2026-11-26",
-    "pending": 0,
+    "pending": 7,
     "repo": 2116,
-    "source_in_scope": 2116
+    "source_in_scope": 2123
    },
-   "check_id": "ru-pravo-voronezh-20261202T060957Z",
-   "commits": null,
+   "check_id": "ru-pravo-voronezh-20261203T060836Z",
+   "commits": {
+    "count": 2,
+    "from": "1afad6dd60bbfa1dabf582f05c09ab3f2e2b24ec",
+    "to": "3387967308824909ef9cf47f54f5746509201c5a"
+   },
    "corpus": "russia/voronezh/acts",
    "error": null,
-   "finished": "2026-12-02T06:10:47Z",
+   "finished": "2026-12-03T06:09:52Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region36: 2116 law-type documents listed (every page read); 2116 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region36: 2123 law-type documents listed (every page read); 2116 held here; 7 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "3600202612020002",
+     "3600202612020003",
+     "3600202612020004",
+     "3600202612020006",
+     "3600202612020008",
+     "3600202612020009",
+     "3600202612020011"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +51,34 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "3600202612020002",
+     "3600202612020003",
+     "3600202612020004",
+     "3600202612020006",
+     "3600202612020008",
+     "3600202612020009",
+     "3600202612020011"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2116 law-type documents in block region36; newest published 2026-11-26",
+   "snapshot": "2123 law-type documents in block region36; newest published 2026-12-02",
    "source": "pravo-voronezh",
-   "started": "2026-12-02T06:09:57Z",
+   "started": "2026-12-03T06:08:36Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261203-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +87,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 198,
+    "versions_checked": 199,
     "versions_differ": 0
    }
   }
