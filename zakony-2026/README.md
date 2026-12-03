@@ -1,6 +1,6 @@
 # Voronezh Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 10 versions, from 2026-02-09 (latest in force: 2026-11-26) · <http://publication.pravo.gov.ru/documents/block/region36>
+Законы 2026 · 11 versions, from 2026-02-09 (latest in force: 2026-12-02) · <http://publication.pravo.gov.ru/documents/block/region36>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -55,7 +55,14 @@
 | Закон № 142-ОЗ | [142-oz.md](142-oz.md) | 1 | 2026-11-26 |
 | Закон № 143-ОЗ | [143-oz.md](143-oz.md) | 1 | 2026-11-26 |
 | Закон № 144-ОЗ | [144-oz.md](144-oz.md) | 1 | 2026-11-26 |
+| Закон № 145-ОЗ | [145-oz.md](145-oz.md) | 1 | 2026-12-02 |
+| Закон № 146-ОЗ | [146-oz.md](146-oz.md) | 1 | 2026-12-02 |
+| Закон № 147-ОЗ | [147-oz.md](147-oz.md) | 1 | 2026-12-02 |
+| Закон № 148-ОЗ | [148-oz.md](148-oz.md) | 1 | 2026-12-02 |
+| Закон № 149-ОЗ | [149-oz.md](149-oz.md) | 1 | 2026-12-02 |
 | Закон № 15-ОЗ | [15-oz.md](15-oz.md) | 1 | 2026-03-06 |
+| Закон № 150-ОЗ | [150-oz.md](150-oz.md) | 1 | 2026-12-02 |
+| Закон № 151-ОЗ | [151-oz.md](151-oz.md) | 1 | 2026-12-02 |
 | Закон № 16-ОЗ | [16-oz.md](16-oz.md) | 1 | 2026-03-06 |
 | Закон № 17-ОЗ | [17-oz.md](17-oz.md) | 1 | 2026-03-06 |
 | Закон № 18-ОЗ | [18-oz.md](18-oz.md) | 1 | 2026-03-06 |
