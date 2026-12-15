@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Voronezh Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-14 15:07 UTC, Voronezh Oblast: Official Internet Portal of Legal Information (region36): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-15 15:06 UTC, Voronezh Oblast: Official Internet Portal of Legal Information (region36): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-15 15:06](checks/2026-12.md#ru-pravo-voronezh-20261215t150623z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 14:06](checks/2026-12.md#ru-pravo-voronezh-20261215t140631z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 13:06](checks/2026-12.md#ru-pravo-voronezh-20261215t130617z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 12:06](checks/2026-12.md#ru-pravo-voronezh-20261215t120612z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 11:06](checks/2026-12.md#ru-pravo-voronezh-20261215t110612z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 10:31](checks/2026-12.md#ru-pravo-voronezh-20261215t103120z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 09:06](checks/2026-12.md#ru-pravo-voronezh-20261215t090603z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 05:13](checks/2026-12.md#ru-pravo-voronezh-20261215t051337z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 15:07](checks/2026-12.md#ru-pravo-voronezh-20261214t150718z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 14:07](checks/2026-12.md#ru-pravo-voronezh-20261214t140734z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 13:06](checks/2026-12.md#ru-pravo-voronezh-20261214t130642z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
