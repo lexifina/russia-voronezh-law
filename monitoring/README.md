@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Voronezh Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:06 UTC, Voronezh Oblast: Official Internet Portal of Legal Information (region36): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:11 UTC, Voronezh Oblast: Official Internet Portal of Legal Information (region36): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:11](checks/2026-12.md#ru-pravo-voronezh-20261226t211118z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:06](checks/2026-12.md#ru-pravo-voronezh-20261223t080654z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:12](checks/2026-12.md#ru-pravo-voronezh-20261223t051241z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:06](checks/2026-12.md#ru-pravo-voronezh-20261222t150641z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:06](checks/2026-12.md#ru-pravo-voronezh-20261222t140656z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:06](checks/2026-12.md#ru-pravo-voronezh-20261222t130626z) | pravo-voronezh | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 06:11](checks/2026-11.md#ru-pravo-voronezh-20261129t061127z) | pravo-voronezh | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 06:18](checks/2026-11.md#ru-pravo-voronezh-20261128t061811z) | pravo-voronezh | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 06:03](checks/2026-11.md#ru-pravo-voronezh-20261127t060359z) | pravo-voronezh | 14 | 11 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-voronezh-law/compare/5f2cbc658d37...d9249f02aa83) |
-| [2026-11-26 06:11](checks/2026-11.md#ru-pravo-voronezh-20261126t061131z) | pravo-voronezh | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:53](checks/2026-11.md#ru-pravo-voronezh-20261125t065335z) | pravo-voronezh | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 15:03](checks/2026-11.md#ru-pravo-voronezh-20261124t150306z) | pravo-voronezh | 14 | 16 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-voronezh-law/compare/c3eb4b9199c8...9ce29e5021d3) |
 
 ## Check it yourself
 
